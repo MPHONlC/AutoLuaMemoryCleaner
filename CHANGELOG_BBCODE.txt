@@ -1,0 +1,35 @@
+[b][COLOR="Orange"]Version 2026.10.19.17.20[/COLOR]: [COLOR="Gray"][i](10/19/2026)[/i][/COLOR][/b]
+
+[SIZE="2"][b][COLOR="RoyalBlue"]Technical Style & Logic:[/COLOR][/b][/SIZE]
+[LIST]
+[*] The status window uses a plain scene fragment, so it can't pass add-on taint to the next screen.
+[*] Less work building the status window's memory text.
+[*] The memory display keeps its own spot, size and scale in keyboard and gamepad mode on [COLOR="#FF69B4"]PC[/COLOR].
+[/LIST]
+
+[SIZE="2"][b][COLOR="RoyalBlue"]Gamepad:[/COLOR][/b][/SIZE]
+[LIST]
+[*] Move UI [COLOR="Gray"][i](Sticks)[/i][/COLOR] is Move and resize UI [COLOR="Gray"][i](Sticks)[/i][/COLOR] now: the left stick resizes the memory display.
+[/LIST]
+
+[SIZE="2"][b][COLOR="RoyalBlue"]Bug Report:[/COLOR][/b][/SIZE]
+[LIST]
+[*] [COLOR="Lime"]Added[/COLOR] [COLOR="Lime"]Cleanup Method[/COLOR] to the Settings part.
+[*] [COLOR="Lime"]Added[/COLOR] [COLOR="Lime"]Memory Usage section[/COLOR] with Lua and add-on pool memory, on by default.
+[*] [COLOR="Lime"]Added[/COLOR] [COLOR="Lime"]every setting[/COLOR], sliders included, to the Settings part in settings menu order.
+[*] Opens on [COLOR="#FF69B4"]console[/COLOR] and in gamepad mode on [COLOR="#FF69B4"]PC[/COLOR], with stick controls and Options on Y.
+[*] [COLOR="#00FFFF"]/alcbugreport[/COLOR] and [COLOR="#00FFFF"]/alcbug[/COLOR] work on [COLOR="#FF69B4"]console[/COLOR] too now.
+[/LIST]
+
+[SIZE="2"][b][COLOR="RoyalBlue"]Settings Menu:[/COLOR][/b][/SIZE]
+[LIST]
+[*] [COLOR="Lime"]Added[/COLOR] [COLOR="Lime"]links at the end[/COLOR] of the settings on [COLOR="#FF69B4"]console[/COLOR]. [COLOR="Gray"][i](the ones [COLOR="#FF69B4"]PC[/COLOR] shows at the top)[/i][/COLOR]
+[*] [COLOR="Lime"]Added[/COLOR] [COLOR="Lime"]Background Opacity[/COLOR] [COLOR="Gray"][i](%)[/i][/COLOR] for the memory display, kept per mode on [COLOR="#FF69B4"]PC[/COLOR].
+[/LIST]
+
+[SIZE="2"][b][COLOR="RoyalBlue"]Defaults:[/COLOR][/b][/SIZE]
+[LIST]
+[*] [COLOR="#FF69B4"]PC[/COLOR] Lua Threshold starts at [COLOR="Orange"]300 MB[/COLOR]. [COLOR="Gray"][i]([COLOR="Orange"]200 MB[/COLOR] before)[/i][/COLOR]
+[*] [COLOR="Lime"]Min. Growth Since Last Cleanup[/COLOR] starts at [COLOR="Orange"]5 MB[/COLOR] and [COLOR="Orange"]10%[/COLOR]. [COLOR="Gray"][i]([COLOR="Orange"]2 MB[/COLOR] and [COLOR="Orange"]5%[/COLOR] before)[/i][/COLOR]
+[*] Saved settings keep their values; RESET TO DEFAULTS picks up the new ones.
+[/LIST]
