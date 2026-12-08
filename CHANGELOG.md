@@ -1,4 +1,4 @@
-### Version 2026.10.19.17.20 [ October 19th 2026 ]
+### Version 2026.12.08.22.04 [ December 8th 2026 ]
 *   **Technical Style & Logic:**
     *   The status window uses a plain scene fragment, so it can't pass add-on taint to the next screen.
     *   Less work building the status window's memory text.
