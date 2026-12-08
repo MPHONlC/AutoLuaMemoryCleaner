@@ -88,7 +88,7 @@ local save_and_reload
 
 AutoLuaMemoryCleaner = {
 	name = "AutoLuaMemoryCleaner",
-	version = "2026.12.08.22.55",
+	version = "2026.12.09.01.04",
 	defaults = {
 		schema_version = 2,
 		is_enabled = true,
