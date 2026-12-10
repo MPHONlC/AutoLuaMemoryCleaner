@@ -1,0 +1,32 @@
+# Changelog
+
+# VERSION 2026.10.19.17.20 (2026-10-19)
+
+## Technical Style & Logic
+
+- The status window uses a plain scene fragment, so it can't pass add-on taint to the next screen.
+- Less work building the status window's memory text.
+- The memory display keeps its own spot, size and scale in keyboard and gamepad mode on PC.
+
+## Gamepad
+
+- Move UI (Sticks) is Move and resize UI (Sticks) now: the left stick resizes the memory display.
+
+## Bug Report
+
+- Added Cleanup Method to the Settings part.
+- Added Memory Usage section with Lua and add-on pool memory, on by default.
+- Added every setting, sliders included, to the Settings part in settings menu order.
+- Opens on console and in gamepad mode on PC, with stick controls and Options on Y.
+- /alcbugreport and /alcbug work on console too now.
+
+## Settings Menu
+
+- Added links at the end of the settings on console. (the ones PC shows at the top)
+- Added Background Opacity (%) for the memory display, kept per mode on PC.
+
+## Defaults
+
+- PC Lua Threshold starts at 300 MB. (200 MB before)
+- Min. Growth Since Last Cleanup starts at 5 MB and 10%. (2 MB and 5% before)
+- Saved settings keep their values; RESET TO DEFAULTS picks up the new ones.
